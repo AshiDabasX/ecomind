@@ -1,0 +1,63 @@
+/* Mood Selector Container */
+.mood-selector-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem; /* Increased gap for better spacing */
+  margin-top: 2rem;
+  padding: 1rem; /* Added padding for better alignment */
+  background: var(--background-blur); /* Added a subtle background */
+  border-radius: 12px;
+  box-shadow: var(--box-shadow);
+}
+
+/* Mood Emoji */
+.mood-emoji {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  padding: 0.5rem; /* Added padding for better click area */
+  border-radius: 50%; /* Circular shape for emojis */
+  background-color: rgba(255, 255, 255, 0.1); /* Subtle background */
+}
+
+.mood-emoji:hover {
+  transform: scale(1.1); /* Slight hover effect */
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.5); /* Glow effect */
+  background-color: rgba(255, 255, 255, 0.2); /* Highlight on hover */
+}
+
+/* Selected Mood Emoji */
+.mood-emoji.selected {
+  transform: scale(1.3); /* Increased scale for emphasis */
+  box-shadow: 0 0 25px 8px rgba(255, 215, 0, 0.8); /* Stronger glow effect */
+  background-color: rgba(255, 215, 0, 0.2); /* Highlighted background */
+  animation: popUpEffect 0.5s ease-out;
+}
+
+/* Keyframes for Pop-Up Effect */
+@keyframes popUpEffect {
+  0% {
+    transform: scale(0.9);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .mood-selector-container {
+    flex-wrap: wrap; /* Allow wrapping for smaller screens */
+    gap: 1rem; /* Adjust gap for smaller screens */
+  }
+
+  .mood-emoji {
+    font-size: 2.5rem; /* Reduce size for smaller screens */
+  }
+}

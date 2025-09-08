@@ -1,0 +1,30 @@
+/* View Saved Button */
+.view-saved-btn {
+  background-color: #f4a261; /* Warm orange tone */
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 0.6rem 1.4rem; /* Slightly increased padding for better click area */
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500; /* Added font weight for better readability */
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.view-saved-btn:hover {
+  background-color: #e76f51; /* Darker orange for hover */
+  transform: translateY(-2px); /* Slight lift effect */
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); /* Enhanced shadow on hover */
+}
+
+.view-saved-btn:active {
+  background-color: #d65a3a; /* Even darker orange for active state */
+  transform: translateY(0); /* Reset lift effect */
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1); /* Reduced shadow for active state */
+}
+
+.view-saved-btn:focus {
+  outline: 2px solid #f4a261; /* Focus outline for accessibility */
+  outline-offset: 4px;
+}

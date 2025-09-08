@@ -1,0 +1,122 @@
+.saved-worry-container {
+    max-width: 900px;
+    margin: 30px auto; /* Reduced bottom margin for better positioning */
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    position: relative; /* Positioning relative to make adjustments */
+    top: -20px; /* Move the box upwards */
+  }
+  
+  .worry-card {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px; /* Add some space between worry cards */
+  }
+  
+  .analysis-box {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 15px;
+    max-height: 300px; /* Limit height to prevent it from growing too large */
+    overflow-y: auto; /* Scroll if content exceeds max height */
+  }
+  
+  .analysis-scroll {
+    max-height: 250px; /* Set a max height for scrollable area */
+    overflow-y: scroll;
+  }
+  
+  .no-analysis {
+    color: red;
+    font-weight: bold;
+  }
+  
+  .back-button {
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+  
+  .back-button:hover {
+    background: rgba(255, 255, 255, 0.5);
+  }
+  
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  h4 {
+    color: #333;
+  }
+  .worry-detail-page {
+    position: relative;
+    max-width: 900px;
+    margin: 20px auto; /* Reduced margin for better fit on screen */
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    top: -10px; /* Move the entire box upwards */
+  }
+  
+  .back-button {
+    position: absolute; /* Position it to the left corner */
+    left: 20px;
+    top: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+  }
+  
+  .back-button:hover {
+    background: rgba(255, 255, 255, 0.5);
+  }
+  
+  h2 {
+    text-align: center; /* Center the Worry Details header */
+    margin-top: 60px; /* Move it further down for better visibility */
+    color: #333;
+  }
+  
+  h4 {
+    color: #333;
+  }
+  
+  .worry-detail-page .glassmorphic-inner {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+  }
+  
+  .analysis-box {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+  }
+  
+  .no-analysis {
+    color: red;
+    font-weight: bold;
+  }

@@ -1,0 +1,173 @@
+/* General Sleep Journal Layout */
+.sleep-journal {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+  }
+  
+  .sleep-journal textarea,
+  .sleep-journal input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: none;
+    background-color: #ffffffaa;
+  }
+  
+  /* Button group container for horizontal arrangement */
+  .button-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  
+  .button-group .button-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+  }
+  
+  /* Individual Button Styling */
+  .button-group button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #000; /* 🔥 Black text for readability */
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+  }
+  
+  /* Button Hover Effect */
+  .button-group button:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #000; /* 🧼 Keep text black even on hover */
+  }
+  
+  /* Disabled Button Style */
+  button:disabled {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Media Query for Mobile - Ensures buttons stay stacked properly on small screens */
+  @media (max-width: 768px) {
+    .button-group {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  
+  /* Styling for Error or Analysis Message Box */
+  .analysis {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+  }
+  
+  .error-message {
+    color: red;
+    font-weight: bold;
+  }
+  
+  /* Adding Gradient overlay effect at the bottom for visual appeal */
+  body::after {
+    content: "";
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(25, 25, 25, 0.85));
+    pointer-events: none;
+    z-index: -1;
+  }
+  .button-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+  }
+  
+  .button-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.3);
+    color: black; /* Set the font color to black */
+    font-weight: 600;
+    backdrop-filter: blur(6px);
+    transition: all 0.2s ease;
+  }
+  
+  button:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+  }
+  
+  @media (max-width: 768px) {
+    .button-group {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  .inverted-triangle-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .top-row {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .bottom-row {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.6);
+    color: #000; /* black text */
+    font-weight: 600;
+    backdrop-filter: blur(8px);
+    transition: 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+  
+  .analyzing-text {
+    color: #333;
+    font-weight: 500;
+    margin-top: 10px;
+  }

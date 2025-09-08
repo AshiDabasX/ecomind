@@ -1,0 +1,202 @@
+/* Mindfulness.css */
+
+.mindfulness-home {
+    padding: 2rem;
+    text-align: center;
+    color: #ffffff;
+  }
+  
+  .mindfulness-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #ffffffdd;
+  }
+  
+  .mindfulness-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  
+  .glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    padding: 1.5rem;
+    width: 240px;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    color: #ffffffcc;
+  }
+  
+  .glass-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 25px rgba(255, 255, 255, 0.25);
+  }
+  .breathing-box {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    margin: 2rem auto;
+    max-width: 400px;
+  }
+  
+  .breathing-display h3 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .breathing-count {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #3A86FF;
+  }
+  
+  .breathing-controls {
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+  }
+  
+  .start-btn, .stop-btn {
+    background-color: #3A86FF;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .stop-btn {
+    background-color: #FF595E;
+  }
+  .mindfulness-exercise-container {
+    padding: 30px;
+    margin: 0 auto;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    text-align: center;
+    color: #fff;
+    backdrop-filter: blur(10px);
+  }
+  
+  textarea {
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1rem;
+    resize: none;
+  }
+  .glass-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  .brain-dump-textarea {
+    width: 100%;
+    max-width: 700px;
+    height: 300px;
+    padding: 1rem;
+    font-size: 1rem;
+    font-family: inherit;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid #ccc;
+    resize: vertical;
+    color: #222;
+    margin-top: 1rem;
+  }
+  
+  .analyze-button {
+    transition: background-color 0.3s ease;
+  }
+  
+  .analyze-button:hover {
+    filter: brightness(1.1);
+  }
+  
+  .ai-response-section {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-top: 2rem;
+    max-width: 700px;
+    color: #333;
+  }
+  
+  .ai-response-section h3 {
+    margin-bottom: 1rem;
+  }
+  .brain-dump-flexbox {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    margin-top: 1.5rem;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  
+  .brain-dump-left {
+    flex: 0 0 45%; /* Set width to 45% of the parent container */
+    min-width: 250px; /* Minimum width for smaller screens */
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .brain-dump-right {
+    flex: 0 0 45%; /* Set width to 45% of the parent container */
+    min-width: 250px; /* Minimum width for smaller screens */
+    padding: 1rem;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  .saved-dumps-container {
+    padding: 20px;
+  }
+  
+  .saved-dumps-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .saved-dump-card {
+    width: 250px;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  
+  .saved-dump-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .saved-dump-card h3 {
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .saved-dump-card p {
+    font-size: 14px;
+  }

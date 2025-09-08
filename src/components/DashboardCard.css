@@ -1,0 +1,36 @@
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  width: 220px;
+  height: 220px;
+  padding: 1.5rem;
+  text-align: center;
+  color: #f8f8f8; /* Default for dark themes */
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers content vertically */
+  align-items: center; /* Centers content horizontally */
+}
+
+/* Adjusting the text color based on the theme */
+.dashboard-card-light-text {
+  color: #333; /* Dark text for light background */
+}
+
+.dashboard-card-dark-text {
+  color: #f8f8f8; /* Light text for dark background */
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}

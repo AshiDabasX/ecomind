@@ -1,0 +1,140 @@
+/* Sleep Journal Details Page */
+.sleep-detail-page {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    position: relative;
+  }
+  
+  /* Header Row */
+  .header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  /* Center Title in Header */
+  .center-title {
+    flex: 1;
+    text-align: center;
+    margin-right: 40px; /* offset back button width */
+  }
+  
+  /* Back Button */
+  .back-button {
+    background-color: rgba(255, 255, 255, 0.3);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+  }
+  
+  /* Inner Glassmorphic Box */
+  .glassmorphic-inner {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    max-height: 300px;
+    overflow: auto;
+  }
+  
+  /* Analysis Section */
+  .analysis-section {
+    max-height: 300px;
+    overflow-y: auto;
+  }
+  
+  /* No Analysis Message */
+  .no-analysis {
+    margin-top: 20px;
+    color: #444;
+    font-style: italic;
+  }
+  
+  /* Scrollable Box for Text Content */
+  .scrollable-box {
+    max-height: 200px;
+    overflow-y: auto;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+    padding: 15px;
+  }
+  
+  /* Button Group for Action Buttons (Save, View, etc.) */
+  .button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  /* Button Styling */
+  .button-group button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #fff;
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+  }
+  
+  /* Hover Effect for Buttons */
+  .button-group button:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+  }
+  
+  /* Styling for Entry Details */
+  .entry-details {
+    margin-bottom: 20px;
+  }
+  
+  .entry-details p {
+    font-size: 18px;
+    margin: 10px 0;
+  }
+  
+  /* Title Styling for the Journal */
+  h2 {
+    text-align: center;
+  }
+  
+  /* No Analysis Text */
+  .no-analysis {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+  }
+  .button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .button-group button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.6);
+    color: #000;
+    font-weight: bold;
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+  }
+  
+  .button-group button:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+  }

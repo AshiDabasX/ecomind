@@ -1,38 +1,405 @@
-.App {
+/* Universal Name Tag Style */
+.name-tag {
+  font-size: 3rem;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  position: relative;
   text-align: center;
+  color: #ffffff;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.8), 0 0 25px rgba(255, 255, 255, 0.6);
+  transition: all 0.3s ease-in-out;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Celestial Serenity - Divine Glow */
+.theme-celestial .name-tag {
+  color: #fff;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 1), 0 0 25px rgba(255, 255, 255, 0.8), 0 0 50px rgba(255, 215, 0, 0.8), 0 0 80px rgba(255, 215, 0, 0.9);
+  animation: celestialGlow 1.5s infinite alternate;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+@keyframes celestialGlow {
+  0% {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6), 0 0 20px rgba(255, 255, 255, 0.4), 0 0 40px rgba(255, 215, 0, 0.6);
+  }
+  50% {
+    text-shadow: 0 0 25px rgba(255, 255, 255, 1), 0 0 50px rgba(255, 255, 255, 0.7), 0 0 80px rgba(255, 215, 0, 0.9);
+  }
+  100% {
+    text-shadow: 0 0 15px rgba(255, 255, 255, 1), 0 0 35px rgba(255, 255, 255, 0.9), 0 0 60px rgba(255, 215, 0, 1);
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Moonlit Mirage - Subtle Divine Effect */
+.theme-moonlit .name-tag {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 0 0 20px rgba(255, 255, 255, 0.5), 0 0 30px rgba(173, 216, 230, 0.8);
+  animation: moonlitGlow 2s infinite alternate;
+}
+
+@keyframes moonlitGlow {
+  0% {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 0 0 25px rgba(173, 216, 230, 0.5);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 1), 0 0 40px rgba(173, 216, 230, 0.7);
+  }
+  100% {
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.9), 0 0 30px rgba(173, 216, 230, 1);
+  }
+}
+
+/* Sparkle Effect (Surprise) for Celestial Serenity & Moonlit Mirage */
+.theme-celestial .name-tag::after,
+.theme-moonlit .name-tag::after {
+  content: "✨";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 2rem;
+  color: #ffcc00;
+  opacity: 0;
+  transform: translate(-50%, -50%) rotate(45deg);
+  animation: sparkleEffect 2s infinite ease-in-out;
+}
+
+@keyframes sparkleEffect {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(1) rotate(45deg); }
+  50% { opacity: 1; transform: translate(-50%, -50%) scale(1.2) rotate(60deg); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1) rotate(45deg); }
+}
+
+/* Font Sizes and General Styling */
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: inherit;
+  transition: all 0.5s ease;
+}
+/* Sidebar - fix position and full hide */
+.theme-sidebar {
+  position: fixed;
+  top: 0;
+  left: -310px; /* Hide completely */
+  width: 300px;
+  height: 100vh;
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  padding: 20px;
+  transition: left 0.4s ease;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+}
+
+.theme-sidebar.open {
+  left: 0;
+}
+
+/* Close button styling */
+.close-sidebar-button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  background-color: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.sidebar-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+/* ---------------- GLASSMORPHISM ------------------ */
+
+.theme-sidebar {
+  position: fixed;
+  top: 0;
+  left: -310px;
+  width: 300px;
+  height: 100vh;
+  padding: 20px;
+  transition: left 0.4s ease;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+
+  /* Glassmorphism */
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.theme-sidebar.open {
+  left: 0;
+}
+
+/* Close Button */
+.close-sidebar-button {
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 5px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 0.85rem;
+  color: inherit;
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.close-sidebar-button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ---------------- HEADER: Gradient Glow Text ------------------ */
+
+.name-tag {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  line-height: 1.1;
+
+  background: linear-gradient(120deg, #c2e9fb, #a1c4fd, #d4fc79);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.25);
+}
+
+/* ---------------- QUOTE STYLING ------------------ */
+
+.quote {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.2rem;
+  color: #e0e0e0;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+/* ---------------- TOGGLE BUTTON ------------------ */
+
+.sidebar-toggle {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 20;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.sidebar-toggle:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ---------------- GENERAL LAYOUT ------------------ */
+
+.app-container {
+  padding: 2rem;
+  font-family: 'Outfit', sans-serif;
+}
+
+.theme-content {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding-top: 5vh;
+  gap: 2rem;
+}
+
+/* ---------------- MINIMAL / FLUID UI ------------------ */
+
+h2 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 500;
+  font-size: 1.5rem;
+  color: #f8f8f8;
+  margin-bottom: 1rem;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Optional UI enhancement: remove outlines */
+button:focus,
+input:focus {
+  outline: none;
+}
+
+/* Optional: soften scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+/* Layout */
+.app-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  z-index: 0;
+}
+
+.glass-blur-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.08);
+  z-index: 1;
+}
+
+.app-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+}
+
+/* Title & Quote */
+.title-gradient {
+  font-size: 3rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ffffff, #dcdcdc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.quote {
+  font-size: 1.3rem;
+  margin-top: 1rem;
   color: white;
+  text-shadow: 0 0 6px rgba(0,0,0,0.5);
 }
 
-.App-link {
-  color: #61dafb;
+/* Sidebar */
+.theme-sidebar {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: -280px;
+  width: 260px;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  transition: all 0.4s ease-in-out;
+  z-index: 5;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.glassmorphic {
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-toggle {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 0.5rem 1rem;
+  background: transparent;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Dashboard Card Styles */
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.9); /* light background */
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1rem;
+  color: #111;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+
+.dashboard-card p {
+  color: #333; /* Dark color for text */
+  font-weight: 600;
+}
+
+/* Fixing the text color for the CBT Card */
+.dashboard-card.cbt-card p {
+  color: #fff !important; /* Ensure text is white on CBT card */
+}
+
+/* Additional Customization for CBT Card */
+.cbt-card {
+  background: rgba(0, 0, 0, 0.5); /* Darker background for contrast */
+  color: white; /* Make sure the text stands out */
+}
+.dashboard-card.cbt-card {
+  background-color: #2c3e50; /* Dark background */
+  color: #ecf0f1; /* Light text */
+}
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+}
+
+.fade-in {
+  opacity: 1;
+  transition: opacity 0.6s ease-in-out;
+}
+body, html {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  height: 100%;
+  overflow-x: hidden;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }

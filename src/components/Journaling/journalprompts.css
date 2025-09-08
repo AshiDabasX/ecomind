@@ -1,0 +1,146 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: black;
+  overflow-x: hidden;
+}
+
+.journal-prompts-container {
+  min-height: 100vh;
+  width: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #0f0f0f;
+}
+
+.glass-panel {
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.prompt-list {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  max-width: 800px;
+}
+
+.prompt-item {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(6px);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.custom-prompt-section {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  margin-top: 1rem;
+  max-width: 1000px;
+  width: 100%;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.custom-input {
+  flex: 1;
+  font-size: 1rem;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  resize: vertical;
+  min-height: 3rem;
+}
+
+.generate-button,
+.custom-prompt-button {
+  padding: 0.8rem 1rem;
+  background-color: #6c63ff;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+}
+
+.generate-button:hover,
+.custom-prompt-button:hover {
+  background-color: #5548d2;
+}
+
+.journal-prompts-page {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.input-generate-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: stretch;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.input-generate-wrapper textarea {
+  flex: 1;
+  min-height: 100px;
+  padding: 1rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+
+.input-generate-wrapper button {
+  padding: 0 16px;
+  font-size: 1rem;
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.3s;
+}
+
+.input-generate-wrapper button:hover {
+  background-color: #5848d2;
+}
+
+@media (max-width: 600px) {
+  .input-generate-wrapper {
+    flex-direction: column;
+  }
+
+  .input-generate-wrapper button {
+    width: 100%;
+    padding: 10px;
+  }
+}
